@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Gift for You 🌷</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(ellipse, #351b2b, #100b12 75%);
+      color: #fff0e8;
+      font-family: Georgia, serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .container { max-width: 650px; width: 100%; }
+
+    .small {
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #e8a9bd;
+      font: 11px Arial, sans-serif;
+    }
+
+    h1 {
+      font-size: clamp(32px, 7vw, 48px);
+      font-weight: normal;
+      margin: 18px 0;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 18px;
+      display: block;
+      margin: 25px auto;
+      box-shadow: 0 0 45px #e77b9b35;
+    }
+
+    .message {
+      font-size: 23px;
+      color: #ffd5df;
+      margin: 25px 0;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font: 11px Arial, sans-serif;
+      color: #a88998;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <div class="small">A little something for you</div>
+
+    <h1>Merry Christmas Lavigne </h1>
+
+    <video autoplay muted loop playsinline controls>
+      <source src="video/tulip_bouquet.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+
+  <div class="letter" id="myLetter">
+    <h2>Dear Lavigne,</h2>
+
+    <p>
+      I've been wanting to tell you something for a while now.
+      <!-- Write your confession here -->
+    </p>
+
+    <p>
+      I don't know exactly where this will lead, but I just
+      wanted to be honest about how I feel.
+    </p>
+
+    </p>
+  </div>
+</div>
+
+  </main>
+
+  <script>
+  function openLetter() {
+    document.getElementById("myLetter").classList.toggle("show");
+  }
+</script>
+</body>
+</html>

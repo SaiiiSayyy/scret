@@ -1,0 +1,19 @@
+.letter h2 {
+  color: #b84f70;
+  font-weight: normal;
+}
+
+.letter.show {
+  display: block;
+}
+
+.signature {
+  text-align: right;
+  font-style: italic;
+  margin-top: 25px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
